@@ -1,0 +1,34 @@
+{
+  "captures": [
+    "The-Doldrums-Strike.png",
+    "The-Doldrums-Quiet.png",
+    "The-Doldrums-Bottle.png",
+    "The-Doldrums-Reverse.png",
+    "The-Doldrums-Cork.png",
+    "The-Doldrums-Mobile.png"
+  ],
+  "renderChecks": {
+    "quietBoundary": "f82964cef0dd1f141aa918cd203e10882d1bc4aef63a2f9f2e86a0bf8a821564",
+    "strikeBoundary": "e214f847c55ed34702e0ad4102fc7cfad14b14e0c55be4bcb573cf66f7c7d7bf",
+    "glassDifference": true,
+    "reverseAngleDifference": true,
+    "phasesAcrossTheCycle": 16
+  },
+  "controls": {
+    "mouse360": true,
+    "wheelZoom": true,
+    "idleOrbit": true,
+    "spacePause": true,
+    "mobileTouchDrag": true,
+    "mobilePinchZoom": true,
+    "reducedMotion": true
+  },
+  "renderBackend": "Chromium WebGL 2 via ANGLE SwiftShader",
+  "viewports": [
+    "1280x800 desktop",
+    "700x440 desktop",
+    "390x844 mobile emulation"
+  ],
+  "browserErrors": [],
+  "externalRequests": 0
+}
